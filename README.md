@@ -12,7 +12,6 @@ Colección académica de programas en Python para practicar métodos numéricos.
 - [Cómo se calcula el error](#cómo-se-calcula-el-error)
 - [Limitaciones y precauciones](#limitaciones-y-precauciones)
 - [Material complementario](#material-complementario)
-- [Wiki y documentación ampliada](#wiki-y-documentación-ampliada)
 
 ## Requisitos y ejecución
 
