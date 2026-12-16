@@ -115,6 +115,3 @@ Cuando el valor nuevo es cero, algunos scripts recurren a la diferencia absoluta
 
 El repositorio también contiene documentos de Word, PDF y texto asociados con los talleres, sistemas lineales, integración numérica y el método de Euler. No son programas Python ejecutables. En particular, el árbol actual incluye material de apoyo sobre integración (`Integracion Numerica/Depsek/Invstigacion.txt`) y EDO/Euler (`EDO y Metodo de Euler/`), pero no un script Python para esos temas.
 
-## Wiki y documentación ampliada
-
-La [wiki de documentación del repositorio](docs/wiki/Home.md) incluye el recorrido conceptual, las fórmulas principales y cómo se relacionan los scripts con cada método. Está versionada junto con el código para que sus páginas sean fáciles de encontrar y mantener.
